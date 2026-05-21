@@ -135,6 +135,8 @@ WHERE data_quality_flag IS NULL;
 ---
 
 ## 📊 Power BI Dashboard
+### Dashboard Preview
+<img src="Hospital Data Analytics System SQL Project/Screenshot 2026-05-21 122213.png" alt="Hospital Power BI Dashboard" width="600">
 
 The Power BI report connects directly to the SQL Server cleaned view and includes:
 
